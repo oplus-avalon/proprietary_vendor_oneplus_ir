@@ -9,8 +9,7 @@ android_app_import {
     name: "ConsumerIRApp",
     owner: "oneplus",
     apk: "proprietary/product/app/ConsumerIRApp/ConsumerIRApp.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
