@@ -21,6 +21,7 @@ from extract_utils_oplus.coui_material import (
 blob_fixups: blob_fixups_user_type = {
     'product/app/ConsumerIRApp/ConsumerIRApp.apk': blob_fixup()
         .call(blob_fixup_coui_unpack_sources)
+        .patch_dir('blob-patches/ConsumerIRApp')
         .call(blob_fixup_coui_material_capabilities)
         .call(blob_fixup_consumerir_sdk)
         .apktool_pack()

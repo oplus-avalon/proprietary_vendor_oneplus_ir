@@ -1,0 +1,14 @@
+diff --git a/smali_classes2/com/oplus/consumerIRApp/navigation/HomeActivity.smali b/smali_classes2/com/oplus/consumerIRApp/navigation/HomeActivity.smali
+--- a/smali_classes2/com/oplus/consumerIRApp/navigation/HomeActivity.smali
++++ b/smali_classes2/com/oplus/consumerIRApp/navigation/HomeActivity.smali
+@@ -2438,7 +2438,9 @@
+ 
+     invoke-static {v2, v1}, Lcom/oplus/consumerIRApp/navigation/utils/a0;->c(Ljava/lang/String;Ljava/lang/String;)V
+ 
+-    invoke-virtual {p0, v0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
++    const/4 v0, 0x0
++
++    invoke-virtual {p0, v0}, Lcom/oplus/consumerIRApp/navigation/HomeActivity;->K0(I)V
+ 
+     return-void
+ .end method
